@@ -27,7 +27,7 @@
 
 ## 配布版 4.1 と仕組み
 
-[配布セット](public/question-horizon-v4.zip)には、ブラウザで開ける単体のHTML、プロンプト全文、遊び方が入っています。HTMLが開けないときはテキスト版を使えます。
+[配布セット](public/question-horizon-v4.zip)には、ブラウザで開ける単体のHTML、プロンプト全文、遊び方、MITライセンスの全文が入っています。HTMLが開けないときはテキスト版を使えます。
 
 このページはプロンプトを端末内で用意します。チャット機能は含まれません。AIに送信する内容は利用先のサービスに渡るので、個人情報や秘密は伏せてください。
 
@@ -40,3 +40,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory public
 ```
 
 [ページとプロンプト本文](public/index.html)と[コース選択・コピー処理](public/copy.js)が主なソースです。
+
+## ライセンス
+
+[MIT License](LICENSE) © 2026 kentaroid-bot
