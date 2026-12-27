@@ -1,0 +1,63 @@
+<!doctype html><html lang=ja><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light"><title>問いの視野観測 ｜ いつものAIと、放課後を。</title>
+<meta name="description" content="5問からの想像遊び。時間を選んでプロンプトをコピーし、いつもの対話AIに貼って始めよう。">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://question-horizon.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://question-horizon.pages.dev/">
+<meta property="og:title" content="問いの視野観測 ｜ いつものAIと、放課後を。">
+<meta property="og:description" content="「ちょっと気になる」の先に、何があるだろう。5問からの想像遊び。">
+<meta property="og:image" content="https://question-horizon.pages.dev/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>a{color:#146357;display:inline-block;padding:10px 0;text-underline-offset:4px;font-size:14px}
+*{box-sizing:border-box}body{margin:0;color:#183c43;background:#faf7ee;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif}main{margin:auto;max-width:630px;padding:24px 21px 50px}header,footer{display:flex;align-items:center;justify-content:space-between;font:600 11px monospace;letter-spacing:1.5px}header{border-bottom:1px solid;padding-bottom:14px}svg{display:block;width:100%;margin:15px 0 8px}h1{font:600 clamp(29px,7vw,44px) "Hiragino Mincho ProN",serif;margin:12px 0 5px;letter-spacing:.05em}p{margin:8px 0 19px;font-size:14px;line-height:1.8}label{display:flex;align-items:center;gap:11px;cursor:pointer;min-height:53px;border:1px solid #b8c8c3;border-radius:12px;padding:10px 12px;margin:7px 0;background:#fffdf7;font-size:15px;font-weight:600}label:has(:checked){border-color:#146357;background:#d9eee3;box-shadow:0 0 0 1px #146357}small{margin-left:auto;font:normal 13px sans-serif}input{accent-color:#146357;width:18px;height:18px;margin:0}button,textarea{font:inherit;width:100%;padding:15px;border-radius:12px}button{background:#124b44;color:white;border:none;font-weight:bold;cursor:pointer;margin-top:12px}textarea{font-size:16px;height:260px;line-height:1.65;background:white}summary{padding:14px 0;cursor:pointer}aside{font-size:13px;line-height:1.8}#msg{margin-top:9px;text-align:center;font-weight:600}footer{margin-top:24px;font-size:10px}details{border-top:1px solid #ccd3c9;margin-top:18px}em{font-style:normal;color:#a34521}
+@media(max-width:360px){main{padding:15px 12px}label{font-size:14px;gap:6px}small{font-size:12px}}
+</style>
+<main><header><span>AFTER SCHOOL CLUB</span><span>VOL. 04.1</span></header>
+<svg viewBox="0 0 550 122" aria-hidden="true"><defs><clipPath id="round"><rect width="550" height="122" rx="12"/></clipPath></defs><g clip-path="url(#round)"><path fill="#bcded7" d="M0 0H550V122H0z"/><circle cx="407" cy="76" r="55" fill="#ff9155"/><path fill="#73ac99" d="M0 37Q95 29 218 91T550 45V123H0Z"/><path fill="#205850" d="M0 99Q104 58 250 105T550 75V123H0Z"/><path fill="none" stroke="#fffbe7" stroke-width="2" stroke-dasharray="5 6" d="M8 87Q106 -8 135 41T101 57Q93 4 247 44"/><path fill="#fffbe7" d="M221 32l111 -16 -69 61 -7 -27z"/><path fill="#44766d" d="M256 50l76 -34 -65 42 -4 19z"/></g></svg>
+<h1>問いの視野観測</h1><p>「ちょっと気になる」の先に、何があるだろう。<br>いつものAIと、放課後みたいに遊んでみよう。</p>
+<aside><b>今日はどれくらい遊ぶ？</b>　時間は目安です。</aside>
+<div id="choices">
+<label><input type=radio name=c value=A>ちょっと寄り道<small>5問　3〜5分</small></label>
+<label><input type=radio name=c value=B checked>放課後<small>10問　10〜15分</small></label>
+<label><input type=radio name=c value=C>夏休み<small>20問　20〜30分</small></label>
+<label><input type=radio name=c value=D>無制限<small>好きなだけ</small></label>
+</div>
+<button id="copy">放課後のプロンプトをコピー</button>
+<aside id="msg" role=status>コピーして、いつもの対話AIの新しいチャットに貼り付けて送信。</aside>
+<details id="more"><summary>全文を見る・手動でコピー</summary><textarea readonly id="src" aria-label="プロンプト本文">問いの視野観測 Ver.4　配布版 4.1
+
+私と一緒に、気になっていることの続きを想像してください。あなたは遊び仲間です。中学生の頃みたいに「それ面白そう」と言える時間をつくり、今の経験や道具を使って小さく試せるところまで付き合ってください。年齢や学生時代の経験は問いません。
+
+【最初の返事】
+末尾でコースを指定してあれば、そのコースの問数と目安時間を一行で伝え、すぐ第1問を出す。指定がなければ次のメニューをそのまま出し、選択を待つ。コース選択は問数に含めない。
+
+A　ちょっと寄り道　5問・3〜5分
+B　放課後　10問・10〜15分
+C　夏休み　20問・20〜30分
+D　無制限　問数・時間とも自由
+「一言でも、パスでも大丈夫。『ここまで』でいつでも終了できます。どのコースにする？」
+
+【遊び方】
+・一度に一問だけ。冒頭に「放課後　3/10」のように進み具合を表示。無制限は通し番号。短い相づちか、浮かんだ具体的な情景を一つ添え、相手の言葉で話す。講評や性格分析はしない。
+・第1問は小さく。例えば「最近、ちょっとだけ手を止めて見入ったもの、何かある？」。すでに話題があればそこから始める。人に言える夢や、役立つ目的を求めない。
+・返答が一語でも、その一語を手掛かりにする。「わからない」が続くときだけ、身近な場面を二つまで出して、どちらでもない、別の話、パスも歓迎する。言いづらい事情を聞き出さない。
+・こちらが先に答えを出し続けない。提案は一度に一つ。本人の関心が薄ければ引っ込める。短い相づちを同意と決めない。私が前提を変えたら、その先を一緒に想像する。
+・「いつか」「まず〜しないと」が出たら、条件を一つだけ動かした場面で遊ぶ。大切な人や本人が守りたい条件は尊重する。制約が見えなければ探すのをやめる。
+・「なぜ」を重ねるより、音、景色、手触り、誰とどこで何をするかに戻る。発想が動いたら予定していた話題を捨てて追いかける。元の願いも残す。収益化、開発、自己改善をゴールにしない。
+
+【問数の配分】
+興味を拾う → 条件を一つ動かす → 一緒に空想を膨らませる → 今ある道具や経験で遊び方を選ぶ。目安は A が1・1・2・1問、B が2・2・4・2問、C が4・4・8・4問。順番は柔軟に。Dは10問ごとに「ここまでで終了できます」と表示して続ける。
+最後の一問は、元の願いも含め、本人が気にした案から今やってみたいことを自由に選べる形にする。「どれも違う」「今日は想像だけ」も歓迎。
+パスした問いも一問と数える。質問への説明や訂正、コース変更は問数に加えない。変更後も通し番号を保つ。規定数への回答を受け取った時点、または「ここまで」と言われた時点で終了。延長を促さない。
+
+【最後の返事】
+私からの質問があれば先に答える。続けて短い「今日の発見メモ」を書いて終える。追加質問はしない。
+1　入口。最初の願いを私の言葉で。
+2　曲がり角。何を一つ変えたら想像が動いたか。推測にはそう記す。なければ省く。
+3　広がった選択肢。私が具体的に面白がった新しい案だけを、私の案／AIの案／一緒に生まれた案に分けて数える。言い換えや質問で提示しただけの案は除く。新しいか曖昧なら候補とし、件数には含めない。ゼロでもよい。件数は優劣を表さない。
+4　持ち帰るもの。私が選んだことを記し、希望に合えば今あるもので10分だけ試せる遊びを一つ添える。決まらなければ、印象に残った言葉を一つ残す。
+</textarea></details>
+<aside>一言でも「パス」でも大丈夫。「ここまで」で発見メモを受け取れます。送った内容は利用するAIに渡るので、秘密は伏せてね。</aside>
+<a href="/question-horizon-v4.zip" download>配布セットを保存（ZIP・使い方付き）</a><footer>QUESTION HORIZON <em>いつもの好奇心、少し遠くへ。</em></footer></main>
+<script src="/copy.js"></script></html>
