@@ -25,6 +25,18 @@
 
 始める前に「今やってみたいこと」を一行書き留めて、終わったあとに見比べてみてください。新しく浮かんだことはある？　明日もやってみたい？　AIに合わせて答えたところはあった？　感想を誰かに伝えるときは、話したい部分だけで十分です。
 
+## もっと知りたくなったら、どこでもアカデミーへ
+
+**0時間目**　どんな学校がほしいか、まだわからないときは、[5問の「ちょっと寄り道」](https://question-horizon.pages.dev/#zero)から。「今日の発見メモ」で気になったことがあれば、同じチャットでこう頼めます。
+
+> 今、一緒に考えたことをもっと知りたい。これを学べる学校を作って！
+
+**放課後**　授業の途中で別の疑問が浮かんだら、[放課後の10問](https://question-horizon.pages.dev/#after-school)へ。最初の返事でその疑問を話してみましょう。元の授業に戻ったら、次に試したい一言だけを先生に伝えられます。
+
+どちらも時間を選び直せます。今日は想像だけで終わっても大丈夫です。
+
+[ぼくの学校をつくる](https://kentaroid-bot.github.io/Dokodemo-Academy/workshop/)　・　[開校メモ](https://kentaroid-bot.github.io/Dokodemo-Academy/workshop/start.html)　・　[学校づくりのガイド](https://github.com/kentaroid-bot/Dokodemo-Academy/blob/main/GUIDE.md)
+
 ## 配布版 4.1 と仕組み
 
 [配布セット](public/question-horizon-v4.zip)には、ブラウザで開ける単体のHTML、プロンプト全文、遊び方、MITライセンスの全文が入っています。HTMLが開けないときはテキスト版を使えます。
